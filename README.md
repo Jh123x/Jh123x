@@ -7,7 +7,7 @@ Skills: Golang / Python / TypeScript.
 #### 👷 What I'm currently working on
 
 
-- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (5 days ago)
+- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (today)
 - [Jh123x/data-tool](https://github.com/Jh123x/data-tool) - An Online Data Manipulation Tool (1 month ago)
 - [Jh123x/nvim-config](https://github.com/Jh123x/nvim-config) -  (1 month ago)
 - [Jh123x/jh123x.github.io](https://github.com/Jh123x/jh123x.github.io) - Website to Show my projects / competitions (2 months ago)
@@ -28,11 +28,11 @@ Skills: Golang / Python / TypeScript.
 #### Recent MRs
 
 
--    [Jh123x/SG-HYSA-Calculator: chore(rates): refresh GXS, Chocolate and OCBC rates (Nov 2026)](https://github.com/Jh123x/SG-HYSA-Calculator/pull/72) (MERGED): A High Yield Savings Account Calculator (5 days ago)
+-    [Jh123x/SG-HYSA-Calculator: fix: walkthrough scroll and dbs breakpoints](https://github.com/Jh123x/SG-HYSA-Calculator/pull/79) (MERGED): A High Yield Savings Account Calculator (today)
 
--    [Jh123x/data-tool: fix: fix deps](https://github.com/Jh123x/data-tool/pull/36) (MERGED): An Online Data Manipulation Tool (1 month ago)
+-    [Jh123x/SG-HYSA-Calculator: feat(walkthrough): add narrated Remotion demos and docs](https://github.com/Jh123x/SG-HYSA-Calculator/pull/77) (MERGED): A High Yield Savings Account Calculator (1 day ago)
 
--    [Jh123x/data-tool: chore: bump deps](https://github.com/Jh123x/data-tool/pull/35) (CLOSED): An Online Data Manipulation Tool (1 month ago)
+-    [Jh123x/SG-HYSA-Calculator: chore(deps): bump vitest to ^5.0.3 (patched @vitest/mocker)](https://github.com/Jh123x/SG-HYSA-Calculator/pull/76) (MERGED): A High Yield Savings Account Calculator (1 day ago)
 
 
 #### 📜 My recent blog posts
