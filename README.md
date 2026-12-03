@@ -8,8 +8,8 @@ Skills: Golang / Python / TypeScript.
 
 
 - [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (today)
+- [Jh123x/data-tool](https://github.com/Jh123x/data-tool) - An Online Data Manipulation Tool (today)
 - [Jh123x/AdventOfCode](https://github.com/Jh123x/AdventOfCode) - AdventOfCode (today)
-- [Jh123x/data-tool](https://github.com/Jh123x/data-tool) - An Online Data Manipulation Tool (1 month ago)
 - [Jh123x/nvim-config](https://github.com/Jh123x/nvim-config) -  (1 month ago)
 - [Jh123x/jh123x.github.io](https://github.com/Jh123x/jh123x.github.io) - Website to Show my projects / competitions (2 months ago)
 
@@ -22,24 +22,24 @@ Skills: Golang / Python / TypeScript.
 
 
 - [Jh123x/telegram-timer-bot](https://github.com/Jh123x/telegram-timer-bot) ([v1.0.1](https://github.com/Jh123x/telegram-timer-bot/releases/tag/v1.0.1), 3 months ago) - A telegram live timer bot
-- [Jh123x/telegram-bot-on-browser](https://github.com/Jh123x/telegram-bot-on-browser) ([v1.0.1](https://github.com/Jh123x/telegram-bot-on-browser/releases/tag/v1.0.1), 3 months ago) - A Telegram bot that runs on the browser
+- [Jh123x/telegram-bot-on-browser](https://github.com/Jh123x/telegram-bot-on-browser) ([v1.0.1](https://github.com/Jh123x/telegram-bot-on-browser/releases/tag/v1.0.1), 4 months ago) - A Telegram bot that runs on the browser
 - [Jh123x/buildergen](https://github.com/Jh123x/buildergen) ([v0.4.0](https://github.com/Jh123x/buildergen/releases/tag/v0.4.0), 11 months ago) - Buildergen is a code generation tool to create a builder class for generating structs
 
 #### Recent MRs
 
 
--    [Jh123x/SG-HYSA-Calculator: feat(graph): show all series by default with select/deselect all](https://github.com/Jh123x/SG-HYSA-Calculator/pull/82) (MERGED): A High Yield Savings Account Calculator (today)
+-    [Jh123x/SG-HYSA-Calculator: feat: link every blog post from the footer and README](https://github.com/Jh123x/SG-HYSA-Calculator/pull/94) (MERGED): A High Yield Savings Account Calculator (today)
 
--    [Jh123x/SG-HYSA-Calculator: feat: add HSBC Everyday Global account](https://github.com/Jh123x/SG-HYSA-Calculator/pull/81) (MERGED): A High Yield Savings Account Calculator (today)
+-    [Jh123x/SG-HYSA-Calculator: perf: paint the calculator before the chart loads](https://github.com/Jh123x/SG-HYSA-Calculator/pull/93) (OPEN): A High Yield Savings Account Calculator (today)
 
--    [Jh123x/SG-HYSA-Calculator: feat(mobile): add full-bleed graph and device-aware walkthroughs](https://github.com/Jh123x/SG-HYSA-Calculator/pull/80) (MERGED): A High Yield Savings Account Calculator (today)
+-    [Jh123x/SG-HYSA-Calculator: perf: page load lcp reflow](https://github.com/Jh123x/SG-HYSA-Calculator/pull/92) (CLOSED): A High Yield Savings Account Calculator (today)
 
 
 #### 📜 My recent blog posts
 
 
-- [Making the HYSA Calculator explain itself](https://jh123x.com/blog/2026/making-the-hysa-calculator-explain-itself/) (2 days ago)
-- [Making the HYSA Calculator suggest the next step](https://jh123x.com/blog/2026/making-the-hysa-calculator-suggest-the-next-step/) (2 days ago)
+- [Making the HYSA Calculator explain itself](https://jh123x.com/blog/2026/making-the-hysa-calculator-explain-itself/) (3 days ago)
+- [Making the HYSA Calculator suggest the next step](https://jh123x.com/blog/2026/making-the-hysa-calculator-suggest-the-next-step/) (3 days ago)
 - [Free AI APIs: A Guide to Free Tiers](https://jh123x.com/blog/2026/free-ai-apis---a-guide-to-free-tiers/) (3 months ago)
 
 #### My Latest followers
