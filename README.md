@@ -7,9 +7,9 @@ Skills: Golang / Python / TypeScript.
 #### 👷 What I'm currently working on
 
 
-- [Jh123x/AdventOfCode](https://github.com/Jh123x/AdventOfCode) - AdventOfCode (today)
-- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (1 day ago)
-- [Jh123x/data-tool](https://github.com/Jh123x/data-tool) - An Online Data Manipulation Tool (3 days ago)
+- [Jh123x/data-tool](https://github.com/Jh123x/data-tool) - An Online Data Manipulation Tool (today)
+- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (today)
+- [Jh123x/AdventOfCode](https://github.com/Jh123x/AdventOfCode) - AdventOfCode (1 day ago)
 - [Jh123x/nvim-config](https://github.com/Jh123x/nvim-config) -  (1 month ago)
 - [Jh123x/jh123x.github.io](https://github.com/Jh123x/jh123x.github.io) - Website to Show my projects / competitions (2 months ago)
 
@@ -28,18 +28,18 @@ Skills: Golang / Python / TypeScript.
 #### Recent MRs
 
 
--    [Jh123x/SG-HYSA-Calculator: fix: prerender canonical urls](https://github.com/Jh123x/SG-HYSA-Calculator/pull/99) (MERGED): A High Yield Savings Account Calculator (1 day ago)
+-    [Jh123x/SG-HYSA-Calculator: fix: desktop chart layout](https://github.com/Jh123x/SG-HYSA-Calculator/pull/102) (MERGED): A High Yield Savings Account Calculator (1 day ago)
 
--    [Jh123x/SG-HYSA-Calculator: docs: refresh README screenshots and add CI guard](https://github.com/Jh123x/SG-HYSA-Calculator/pull/98) (MERGED): A High Yield Savings Account Calculator (2 days ago)
+-    [Jh123x/SG-HYSA-Calculator: fix: mobile chart overlap](https://github.com/Jh123x/SG-HYSA-Calculator/pull/101) (MERGED): A High Yield Savings Account Calculator (1 day ago)
 
--    [Jh123x/SG-HYSA-Calculator: test: stop the lazy chart snapshot from racing CI](https://github.com/Jh123x/SG-HYSA-Calculator/pull/97) (MERGED): A High Yield Savings Account Calculator (2 days ago)
+-    [Jh123x/SG-HYSA-Calculator: perf: responsiveness](https://github.com/Jh123x/SG-HYSA-Calculator/pull/100) (MERGED): A High Yield Savings Account Calculator (1 day ago)
 
 
 #### 📜 My recent blog posts
 
 
-- [Making the HYSA Calculator explain itself](https://jh123x.com/blog/2026/making-the-hysa-calculator-explain-itself/) (6 days ago)
-- [Making the HYSA Calculator suggest the next step](https://jh123x.com/blog/2026/making-the-hysa-calculator-suggest-the-next-step/) (6 days ago)
+- [Making the HYSA Calculator explain itself](https://jh123x.com/blog/2026/making-the-hysa-calculator-explain-itself/) (1 week ago)
+- [Making the HYSA Calculator suggest the next step](https://jh123x.com/blog/2026/making-the-hysa-calculator-suggest-the-next-step/) (1 week ago)
 - [Free AI APIs: A Guide to Free Tiers](https://jh123x.com/blog/2026/free-ai-apis---a-guide-to-free-tiers/) (3 months ago)
 
 #### My Latest followers
