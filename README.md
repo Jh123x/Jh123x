@@ -7,9 +7,9 @@ Skills: Golang / Python / TypeScript.
 #### 👷 What I'm currently working on
 
 
-- [Jh123x/data-tool](https://github.com/Jh123x/data-tool) - An Online Data Manipulation Tool (today)
 - [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (today)
-- [Jh123x/AdventOfCode](https://github.com/Jh123x/AdventOfCode) - AdventOfCode (1 day ago)
+- [Jh123x/AdventOfCode](https://github.com/Jh123x/AdventOfCode) - AdventOfCode (today)
+- [Jh123x/data-tool](https://github.com/Jh123x/data-tool) - An Online Data Manipulation Tool (1 day ago)
 - [Jh123x/nvim-config](https://github.com/Jh123x/nvim-config) -  (1 month ago)
 - [Jh123x/jh123x.github.io](https://github.com/Jh123x/jh123x.github.io) - Website to Show my projects / competitions (2 months ago)
 
@@ -21,18 +21,18 @@ Skills: Golang / Python / TypeScript.
 #### 🔭 Latest releases I've contributed to
 
 
+- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) ([v0.2.0](https://github.com/Jh123x/SG-HYSA-Calculator/releases/tag/v0.2.0), today) - A High Yield Savings Account Calculator
 - [Jh123x/telegram-timer-bot](https://github.com/Jh123x/telegram-timer-bot) ([v1.0.1](https://github.com/Jh123x/telegram-timer-bot/releases/tag/v1.0.1), 4 months ago) - A telegram live timer bot
 - [Jh123x/telegram-bot-on-browser](https://github.com/Jh123x/telegram-bot-on-browser) ([v1.0.1](https://github.com/Jh123x/telegram-bot-on-browser/releases/tag/v1.0.1), 4 months ago) - A Telegram bot that runs on the browser
-- [Jh123x/buildergen](https://github.com/Jh123x/buildergen) ([v0.4.0](https://github.com/Jh123x/buildergen/releases/tag/v0.4.0), 11 months ago) - Buildergen is a code generation tool to create a builder class for generating structs
 
 #### Recent MRs
 
 
--    [Jh123x/SG-HYSA-Calculator: fix: desktop chart layout](https://github.com/Jh123x/SG-HYSA-Calculator/pull/102) (MERGED): A High Yield Savings Account Calculator (1 day ago)
+-    [Jh123x/SG-HYSA-Calculator: feat: hysa guide changelog](https://github.com/Jh123x/SG-HYSA-Calculator/pull/106) (OPEN): A High Yield Savings Account Calculator (today)
 
--    [Jh123x/SG-HYSA-Calculator: fix: mobile chart overlap](https://github.com/Jh123x/SG-HYSA-Calculator/pull/101) (MERGED): A High Yield Savings Account Calculator (1 day ago)
+-    [Jh123x/SG-HYSA-Calculator: feat: semver release](https://github.com/Jh123x/SG-HYSA-Calculator/pull/105) (MERGED): A High Yield Savings Account Calculator (today)
 
--    [Jh123x/SG-HYSA-Calculator: perf: responsiveness](https://github.com/Jh123x/SG-HYSA-Calculator/pull/100) (MERGED): A High Yield Savings Account Calculator (1 day ago)
+-    [Jh123x/SG-HYSA-Calculator: feat: uob stash posb ocbc savings](https://github.com/Jh123x/SG-HYSA-Calculator/pull/104) (MERGED): A High Yield Savings Account Calculator (today)
 
 
 #### 📜 My recent blog posts
