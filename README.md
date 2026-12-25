@@ -7,7 +7,7 @@ Skills: Golang / Python / TypeScript.
 #### 👷 What I'm currently working on
 
 
-- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (6 days ago)
+- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (1 day ago)
 - [Jh123x/AdventOfCode](https://github.com/Jh123x/AdventOfCode) - AdventOfCode (1 week ago)
 - [Jh123x/nvim-config](https://github.com/Jh123x/nvim-config) -  (2 weeks ago)
 - [Jh123x/data-tool](https://github.com/Jh123x/data-tool) - An Online Data Manipulation Tool (2 weeks ago)
@@ -28,19 +28,19 @@ Skills: Golang / Python / TypeScript.
 #### Recent MRs
 
 
--    [Jh123x/SG-HYSA-Calculator: fix: harden profile parsing, FAQ hash, headers and release notes](https://github.com/Jh123x/SG-HYSA-Calculator/pull/121) (MERGED): A High Yield Savings Account Calculator (6 days ago)
+-    [Jh123x/SG-HYSA-Calculator: chore(rates): refresh Dec 2026 savings rates](https://github.com/Jh123x/SG-HYSA-Calculator/pull/122) (MERGED): A High Yield Savings Account Calculator (1 day ago)
+
+-    [Jh123x/SG-HYSA-Calculator: fix: harden profile parsing, FAQ hash, headers and release notes](https://github.com/Jh123x/SG-HYSA-Calculator/pull/121) (MERGED): A High Yield Savings Account Calculator (1 week ago)
 
 -    [Jh123x/SG-HYSA-Calculator: refactor: shared formatting and rate factories](https://github.com/Jh123x/SG-HYSA-Calculator/pull/120) (MERGED): A High Yield Savings Account Calculator (1 week ago)
-
--    [Jh123x/SG-HYSA-Calculator: refactor: shared formatting and rate factories](https://github.com/Jh123x/SG-HYSA-Calculator/pull/119) (MERGED): A High Yield Savings Account Calculator (1 week ago)
 
 
 #### 📜 My recent blog posts
 
 
+- [Finding security bugs in the SG HYSA Calculator](https://jh123x.com/blog/2026/finding-security-bugs-in-the-sg-hysa-calculator/) (2 days ago)
 - [Making the HYSA Calculator explain itself](https://jh123x.com/blog/2026/making-the-hysa-calculator-explain-itself/) (3 weeks ago)
 - [Making the HYSA Calculator suggest the next step](https://jh123x.com/blog/2026/making-the-hysa-calculator-suggest-the-next-step/) (3 weeks ago)
-- [Free AI APIs: A Guide to Free Tiers](https://jh123x.com/blog/2026/free-ai-apis---a-guide-to-free-tiers/) (4 months ago)
 
 #### My Latest followers
 
