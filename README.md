@@ -7,7 +7,7 @@ Skills: Golang / Python / TypeScript.
 #### 👷 What I'm currently working on
 
 
-- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (4 days ago)
+- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (5 days ago)
 - [Jh123x/AdventOfCode](https://github.com/Jh123x/AdventOfCode) - AdventOfCode (1 week ago)
 - [Jh123x/nvim-config](https://github.com/Jh123x/nvim-config) -  (2 weeks ago)
 - [Jh123x/data-tool](https://github.com/Jh123x/data-tool) - An Online Data Manipulation Tool (3 weeks ago)
@@ -21,24 +21,24 @@ Skills: Golang / Python / TypeScript.
 #### 🔭 Latest releases I've contributed to
 
 
-- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) ([v0.12.2](https://github.com/Jh123x/SG-HYSA-Calculator/releases/tag/v0.12.2), 1 week ago) - A High Yield Savings Account Calculator
+- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) ([v0.12.2](https://github.com/Jh123x/SG-HYSA-Calculator/releases/tag/v0.12.2), 2 weeks ago) - A High Yield Savings Account Calculator
 - [Jh123x/telegram-timer-bot](https://github.com/Jh123x/telegram-timer-bot) ([v1.0.1](https://github.com/Jh123x/telegram-timer-bot/releases/tag/v1.0.1), 4 months ago) - A telegram live timer bot
 - [Jh123x/telegram-bot-on-browser](https://github.com/Jh123x/telegram-bot-on-browser) ([v1.0.1](https://github.com/Jh123x/telegram-bot-on-browser/releases/tag/v1.0.1), 4 months ago) - A Telegram bot that runs on the browser
 
 #### Recent MRs
 
 
--    [Jh123x/SG-HYSA-Calculator: chore(rates): refresh Dec 2026 savings rates](https://github.com/Jh123x/SG-HYSA-Calculator/pull/122) (MERGED): A High Yield Savings Account Calculator (4 days ago)
+-    [Jh123x/SG-HYSA-Calculator: chore(rates): refresh Dec 2026 savings rates](https://github.com/Jh123x/SG-HYSA-Calculator/pull/122) (MERGED): A High Yield Savings Account Calculator (5 days ago)
 
 -    [Jh123x/SG-HYSA-Calculator: fix: harden profile parsing, FAQ hash, headers and release notes](https://github.com/Jh123x/SG-HYSA-Calculator/pull/121) (MERGED): A High Yield Savings Account Calculator (1 week ago)
 
--    [Jh123x/SG-HYSA-Calculator: refactor: shared formatting and rate factories](https://github.com/Jh123x/SG-HYSA-Calculator/pull/120) (MERGED): A High Yield Savings Account Calculator (1 week ago)
+-    [Jh123x/SG-HYSA-Calculator: refactor: shared formatting and rate factories](https://github.com/Jh123x/SG-HYSA-Calculator/pull/120) (MERGED): A High Yield Savings Account Calculator (2 weeks ago)
 
 
 #### 📜 My recent blog posts
 
 
-- [Finding security bugs in the SG HYSA Calculator](https://jh123x.com/blog/2026/finding-security-bugs-in-the-sg-hysa-calculator/) (5 days ago)
+- [Finding security bugs in the SG HYSA Calculator](https://jh123x.com/blog/2026/finding-security-bugs-in-the-sg-hysa-calculator/) (6 days ago)
 - [Making the HYSA Calculator explain itself](https://jh123x.com/blog/2026/making-the-hysa-calculator-explain-itself/) (4 weeks ago)
 - [Making the HYSA Calculator suggest the next step](https://jh123x.com/blog/2026/making-the-hysa-calculator-suggest-the-next-step/) (4 weeks ago)
 
