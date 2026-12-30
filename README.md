@@ -7,11 +7,11 @@ Skills: Golang / Python / TypeScript.
 #### 👷 What I'm currently working on
 
 
-- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (5 days ago)
+- [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) - A High Yield Savings Account Calculator (6 days ago)
 - [Jh123x/AdventOfCode](https://github.com/Jh123x/AdventOfCode) - AdventOfCode (1 week ago)
 - [Jh123x/nvim-config](https://github.com/Jh123x/nvim-config) -  (2 weeks ago)
 - [Jh123x/data-tool](https://github.com/Jh123x/data-tool) - An Online Data Manipulation Tool (3 weeks ago)
-- [Jh123x/jh123x.github.io](https://github.com/Jh123x/jh123x.github.io) - Website to Show my projects / competitions (2 months ago)
+- [Jh123x/jh123x.github.io](https://github.com/Jh123x/jh123x.github.io) - Website to Show my projects / competitions (3 months ago)
 
 #### 🌱 What I'm currently learning/doing
 - Blogging
@@ -28,7 +28,7 @@ Skills: Golang / Python / TypeScript.
 #### Recent MRs
 
 
--    [Jh123x/SG-HYSA-Calculator: chore(rates): refresh Dec 2026 savings rates](https://github.com/Jh123x/SG-HYSA-Calculator/pull/122) (MERGED): A High Yield Savings Account Calculator (5 days ago)
+-    [Jh123x/SG-HYSA-Calculator: chore(rates): refresh Dec 2026 savings rates](https://github.com/Jh123x/SG-HYSA-Calculator/pull/122) (MERGED): A High Yield Savings Account Calculator (6 days ago)
 
 -    [Jh123x/SG-HYSA-Calculator: fix: harden profile parsing, FAQ hash, headers and release notes](https://github.com/Jh123x/SG-HYSA-Calculator/pull/121) (MERGED): A High Yield Savings Account Calculator (1 week ago)
 
@@ -38,9 +38,9 @@ Skills: Golang / Python / TypeScript.
 #### 📜 My recent blog posts
 
 
-- [Finding security bugs in the SG HYSA Calculator](https://jh123x.com/blog/2026/finding-security-bugs-in-the-sg-hysa-calculator/) (6 days ago)
-- [Making the HYSA Calculator explain itself](https://jh123x.com/blog/2026/making-the-hysa-calculator-explain-itself/) (4 weeks ago)
-- [Making the HYSA Calculator suggest the next step](https://jh123x.com/blog/2026/making-the-hysa-calculator-suggest-the-next-step/) (4 weeks ago)
+- [Finding security bugs in the SG HYSA Calculator](https://jh123x.com/blog/2026/finding-security-bugs-in-the-sg-hysa-calculator/) (1 week ago)
+- [Making the HYSA Calculator explain itself](https://jh123x.com/blog/2026/making-the-hysa-calculator-explain-itself/) (1 month ago)
+- [Making the HYSA Calculator suggest the next step](https://jh123x.com/blog/2026/making-the-hysa-calculator-suggest-the-next-step/) (1 month ago)
 
 #### My Latest followers
 
