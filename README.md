@@ -30,7 +30,7 @@ Skills: Golang / Python / TypeScript.
 
 -    [Jh123x/SG-HYSA-Calculator: chore(rates): refresh Dec 2026 savings rates](https://github.com/Jh123x/SG-HYSA-Calculator/pull/122) (MERGED): A High Yield Savings Account Calculator (1 week ago)
 
--    [Jh123x/SG-HYSA-Calculator: fix: harden profile parsing, FAQ hash, headers and release notes](https://github.com/Jh123x/SG-HYSA-Calculator/pull/121) (MERGED): A High Yield Savings Account Calculator (1 week ago)
+-    [Jh123x/SG-HYSA-Calculator: fix: harden profile parsing, FAQ hash, headers and release notes](https://github.com/Jh123x/SG-HYSA-Calculator/pull/121) (MERGED): A High Yield Savings Account Calculator (2 weeks ago)
 
 -    [Jh123x/SG-HYSA-Calculator: refactor: shared formatting and rate factories](https://github.com/Jh123x/SG-HYSA-Calculator/pull/120) (MERGED): A High Yield Savings Account Calculator (2 weeks ago)
 
