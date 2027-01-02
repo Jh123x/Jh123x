@@ -23,7 +23,7 @@ Skills: Golang / Python / TypeScript.
 
 - [Jh123x/SG-HYSA-Calculator](https://github.com/Jh123x/SG-HYSA-Calculator) ([v0.12.2](https://github.com/Jh123x/SG-HYSA-Calculator/releases/tag/v0.12.2), 2 weeks ago) - A High Yield Savings Account Calculator
 - [Jh123x/telegram-timer-bot](https://github.com/Jh123x/telegram-timer-bot) ([v1.0.1](https://github.com/Jh123x/telegram-timer-bot/releases/tag/v1.0.1), 4 months ago) - A telegram live timer bot
-- [Jh123x/telegram-bot-on-browser](https://github.com/Jh123x/telegram-bot-on-browser) ([v1.0.1](https://github.com/Jh123x/telegram-bot-on-browser/releases/tag/v1.0.1), 4 months ago) - A Telegram bot that runs on the browser
+- [Jh123x/telegram-bot-on-browser](https://github.com/Jh123x/telegram-bot-on-browser) ([v1.0.1](https://github.com/Jh123x/telegram-bot-on-browser/releases/tag/v1.0.1), 5 months ago) - A Telegram bot that runs on the browser
 
 #### Recent MRs
 
